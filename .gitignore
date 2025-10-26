@@ -1,0 +1,39 @@
+# Files to ignore by git
+
+# Back-up files
+*~
+*.swp
+
+# Generic auto-generated build files
+*.pyc
+*.pyo
+**/.ipynb_checkpoints/
+
+# Ignore back-up files.
+*~
+
+# Specific auto-generated build files
+/.eggs
+/.tox
+/__pycache__
+api_client/python/build/
+cli_client/python/build/
+importer_client/python/build/
+/dependencies/
+*.egg-info
+
+# Ignore frontend build related files
+node_modules
+timesketch/static/dist
+
+# Test files
+.coverage
+tests-coverage.txt
+
+# Exclude Vagrant runtime files
+vagrant/.vagrant/
+vagrant/*.log
+
+# Exclude .venv folder
+.venv/
+.vscode/*
