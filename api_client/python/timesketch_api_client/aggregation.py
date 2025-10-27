@@ -647,8 +647,6 @@ class AggregationGroup(resource.SketchResource):
 
     def save(self):
         """Save the aggregation group in the database."""
-        if not self._aggregations:
-            return False
 
         data = {
             "name": self._name,
